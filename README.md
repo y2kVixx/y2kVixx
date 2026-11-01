@@ -342,14 +342,14 @@ offline statistics
 
 
 
-  <tr>
-    <td><img src="./img/fv_manga/tokyo-ghoul.jpg" width="80" height="100"></td>
+<tr>
+    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRupBJdt_q71NiM4PzseQEWSlTXeCrJni6f_reL876n5Q&s=10" width="80" height="100"></td>
     <td>
-      <strong>Toyko Ghoul</strong><br>
-      🎥 Anime / Mangá &nbsp; 📅 2014 &nbsp; 👍 85% &nbsp; 🕐 143 Chapter <br>
-      🏷️ Ação, Fantasia Sombria, Gore, Horror Psicológico, Sobrenatural.<br>
+      <strong>Adeus, Eri</strong><br>
+      🎥 Mangá &nbsp; 📅 2022 &nbsp; 👍 90% &nbsp; 🕐 1 Volume (One-shot) <br>
+      🏷️ Drama, Mistério, Psicológico.<br>
     </td>
-  </tr>
+ </tr>
 
 
   
@@ -402,7 +402,8 @@ offline statistics
 
 
 
-<tr>
+ <!-- 
+ <tr>
   <td><img src="./img/fv_manga/100-elf.jfif" width="80" height="100"></td>
   <td>
     <strong>100-nen Ryuunen Shiteru Elf</strong><br>
@@ -410,7 +411,7 @@ offline statistics
     🏷️ Comédia, Fantasia, Escolar, Slice of Life.<br>
   </td>
 </tr>
-
+ -->
 
 
 <!------------------------------------------------------------------------------------------------>
