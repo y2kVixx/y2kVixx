@@ -24,7 +24,7 @@
 
 
 <div data-importer="image" align="center" style="border-radius: 12px; overflow: hidden; width: fit-content; margin: 0 auto;">
-  <img src="https://w.wallhaven.cc/full/85/wallhaven-852k6j.jpg" width="760" height="300" style="display: block;" />
+  <img src="img/banners/makima.jpg" width="760" height="300" style="display: block;" />
 </div>
 
 
@@ -307,7 +307,7 @@ offline statistics
 <!-------------------------------------------------------------------------------------------------------------------------------------------------------->
 
 <p align="center">
- <img src="https://i.ibb.co/JRxQwGgH/upscalemedia-transformed-2.jpg" width="600" height="175" alt=" "> 
+ <img src="img/banners/rei_ayanami.png" width="600" height="190" alt=" "> 
 <p>
 
 <!-------------------------------------------------------------------------------------------------------------------------------------------------------->
@@ -433,7 +433,7 @@ offline statistics
 
 
 <p align="center">
-<img src="https://i.ibb.co/20w5bxSG/POWER.png" width="600" height="175" alt=" ">
+<img src="img/banners/rei_ayanami.png" width="600" height="195" alt=" ">
 <p>
 
 
